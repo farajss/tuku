@@ -1,0 +1,102 @@
+#include <stdio.h>
+
+int main() {
+    int pilihan, jumlah;
+    char nama[50];
+    int nim;
+    float ipk;
+    int i;
+
+    while (1) {
+        printf("\n=== PILIH STATUS MAHASISWA ===\n");
+        printf("1. Cuti\n");
+        printf("2. Aktif\n");
+        printf("3. Lulus\n");
+        printf("0. Keluar\n");
+        printf("Masukkan pilihan: ");
+        scanf("%d", &pilihan);
+
+        if (pilihan == 0) {
+            printf("\nProgram selesai.\n");
+            break;
+        }
+
+        printf("\nJumlah mahasiswa yang akan dimasukkan: ");
+        scanf("%d", &jumlah);
+
+        
+        for (i = 0; i < jumlah; i++) {
+            printf("\n--- Data Mahasiswa %d ---\n", i + 1);
+
+            printf("Nama   : ");
+            scanf("%s", nama);
+            printf("NIM    : ");
+            scanf("%d", &nim);
+            printf("IPK    : ");
+            scanf("%f", &ipk);
+
+            if (pilihan == 1) {
+                printf("Status: Mahasiswa %s berstatus CUTI\n", nama);
+            } 
+            else if (pilihan == 2) {
+                printf("Status: Mahasiswa %s berstatus AKTIF\n", nama);
+            }
+            else if (pilihan == 3) {
+                printf("Status: Mahasiswa %s berstatus LULUS\n", nama);
+            }
+        }#include <stdio.h>
+
+int main() {
+    int pilihan, jumlah;
+    char nama[50];
+    int nim;
+    float ipk;
+    int i;
+
+    while (1) {
+        printf("\n=== PILIH STATUS MAHASISWA ===\n");
+        printf("1. Cuti\n");
+        printf("2. Aktif\n");
+        printf("3. Lulus\n");
+        printf("0. Keluar\n");
+        printf("-----------------------------\n");
+        printf("Masukkan pilihan: ");
+        scanf("%d", &pilihan);
+
+        if (pilihan == 0) {
+            printf("\nProgram selesai.\n");
+            break;
+        }
+
+        printf("\nJumlah mahasiswa yang akan dimasukkan: ");
+        scanf("%d", &jumlah);
+
+        // LOOP INPUT MAHASISWA
+        for (i = 0; i < jumlah; i++) {
+            printf("\n--- Data Mahasiswa %d ---\n", i + 1);
+
+            printf("Nama   : ");
+            scanf("%s", nama);
+            printf("NIM    : ");
+            scanf("%d", &nim);
+            printf("IPK    : ");
+            scanf("%f", &ipk);
+
+            if (pilihan == 1) {
+                printf("Status: Mahasiswa %s berstatus CUTI\n", nama);
+            } 
+            else if (pilihan == 2) {
+                printf("Status: Mahasiswa %s berstatus AKTIF\n", nama);
+            }
+            else if (pilihan == 3) {
+                printf("Status: Mahasiswa %s berstatus LULUS\n", nama);
+            }
+        }
+    }
+
+    return 0;
+}
+    }
+
+    return 0;
+}
